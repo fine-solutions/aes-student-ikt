@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Образовательное пространство ПИШ ВГУ</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width initial-scale=1">
+    <link rel="stylesheet" href="shower/themes/ribbon/styles/styles.css">
+    <style>
+        .shower {
+            --slide-ratio: calc(16 / 9);
+            --vsu-color: 39 53 105;
+            --color-blue: rgb(var(--vsu-color));
+            --color-tinted: rgba(var(--vsu-color) / 0.7);
+            --text-on-picture-color: rgb(var(--vsu-color));
+            --color-mark: rgb(var(--vsu-color))
+        }
+
+        .slide::after {
+            background-image: url(pictures/ribbon.svg);
+        }
+        
+        .slide h2 {
+            margin: 30px 0 0;
+            color: var(--text-on-picture-color);
+            text-align: left;
+            font-size: 70px;
+        }
+
+        .slide p {
+            margin: 10px 0 0;
+            text-align: left;
+            color: var(--text-on-picture-color);
+            font-style: italic;
+            font-size: 20px;
+        }
+
+        .slide p a {
+            color: var(--text-on-picture-color);
+        }
+
+        .slide .bold {
+            font-weight: bold;
+        }
+
+        .slide .mark {
+            color: var(--color-mark);
+        }
+    </style>
+</head>
+<body class="shower list">
+
+    <header class="caption">
+        <h1>Образовательное пространство ПИШ ВГУ</h1>
+        <p>1 сентября 2025 г.</p>
+    </header>
+
+    <section class="slide" id="cover">
+        <h2>Образовательное пространство ПИШ ВГУ</h2>
+        <p>Подробнее на <a href="https://aes.vsu.ru">https://aes.vsu.ru</a></p>
+        <figure>
+            <img class="cover" src="pictures/entrrance.png" alt="Чёрно-белая фотография, на которой небольшая площадь с людьми перед входом в двухэтажное здание со светло-серыми стенами, с большим козырьком.">
+            <figcaption class="copyright right white">
+                <a href="https://andreykolesnikov.com/">© Андрей Колесников и Александр Клюквин</a>
+            </figcaption>
+        </figure>
+        <a class="logo-link" href="https://vsu.ru" title="Официальный сайт ФГБОУ ВО «ВГУ»">
+            <img class="logo-image" src="pictures/vsu.svg" alt="" height="70px">
+        </a>
+        <style>
+            #cover .cover {
+                filter: grayscale(100%) opacity(0.2);
+            }
+
+            #cover .logo-link {
+                text-decoration: none;
+            }
+
+            #cover .logo-image {
+                position: absolute;
+                bottom: 70px;
+            }
+        </style>
+    </section>
+
+    <section class="slide" id="people">
+        <h2>Кто выступит сегодня</h2>
+        <p><br><br></p>
+        <div class="columns two">
+            <article>
+                <img src="pictures/uskov.png" alt="" height="150">
+                <h3><span class="bold">Усков</span><br>Григорий Константинович</h3>
+                <p>Директор ПИШ ВГУ, д.ф.-м.н., проф.</p>
+            </article>
+            <article>
+                <img src="pictures/stepkin.png" alt="" height="150">
+                <h3><span class="bold">Степкин</span><br>Владислав Андреевич</h3>
+                <p>Куратор ООП ИКТиСС, к.ф.-м.н., доц.</p>
+            </article>
+        </div>
+        <style>
+            #people h3 {
+                font-size: 18px;
+                margin: 10px 0 0;
+            }
+
+            #people p {
+                font-size: 14px;
+                margin: 5px 0 0;
+            }
+
+            #people h3 .bold {
+                font-size: 22px;
+                text-transform: uppercase;
+            }
+        </style>
+    </section>
+
+    <section class="slide" id="science-1">
+        <h2>Наука</h2>
+        <figure>
+            <img class="cover" src="pictures/drone.png" alt="Небольшой уютный холл с молодыми людьми, в центре которого на постаменте установлен квадрокоптер, а по бокам цветные лестницы.">
+            <figcaption class="copyright right white">
+                <a href="https://andreykolesnikov.com/">© Андрей Колесников и Александр Клюквин</a>
+            </figcaption>
+        </figure>
+    </section>
+
+    <section class="slide" id="science-2">
+        <h2>Ближайшие 10 лет</h2>
+        <p></p>
+        <ul>
+            <li>Передовые технологии проектирования и создания продукции</li>
+            <li>Экологически чистая и ресурсосберегающая энергетика</li>
+            <li>Развитие интеллектуальных транспортных, энергетических и телекоммуникационных систем</li>
+        </ul>
+    </section>
+
+    <section class="slide" id="science-3">
+        <h2>Исследования</h2>
+        <p></p>
+        <ul>
+            <li>Научная школа с фундаментальной инженерной подготовкой</li>
+            <li>Многолетний опыт работы в области научных исследований</li>
+            <li>Уникальный опыт построения систем автоматизированных измерений</li>
+            <li>Оборудование мирового уровня</li>
+            <li>Апробация результатов на российском и международном уровне</li>
+        </ul>
+    </section>
+
+    <section class="slide" id="science-4">
+        <figure>
+            <img class="cover" src="pictures/slava.jpg" alt="">
+            <figcaption class="copyright right white">
+                <a href="https://aes.vsu.ru/">© ПИШ ВГУ</a>
+            </figcaption>
+        </figure>
+    </section>
+
+    <section class="slide" id="science-5">
+        <h2>Проекты</h2>
+        <p></p>
+        <ul>
+            <li>Уникальный опыт разработки высокотехнологичных продуктов</li>
+            <li>Многолетний опыт привлечения государственных и частных инвестиций</li>
+            <li>Постоянное обновление научно-исследовательских команд</li>
+            <li>Продукты, разработанные для компаний мирового уровня</li>
+            <li>Признание на региональном, федеральном и международном уровне</li>
+        </ul>
+    </section>
+
+    <section class="slide" id="science-6">
+        <figure>
+            <img class="cover" src="pictures/equipment.png" alt="">
+            <figcaption class="copyright right white">
+                <a href="https://aes.vsu.ru/">© ПИШ ВГУ</a>
+            </figcaption>
+        </figure>
+        <style>
+            #science-6 .cover {
+                width: 100%;
+            }
+        </style>
+    </section>
+
+    <section class="slide" id="science-7">
+        <h2>Прототипирование</h2>
+        <p></p>
+        <ul>
+            <li>Внутренние команды дизайнеров, разработчиков, инженеров, учёных</li>
+            <li>Многолетний опыт презентации продуктов и участия в выставках</li>
+            <li>Опыт коммерциализации высокотехнологичных продуктов</li>
+            <li>Оборудование для прототипирования</li>
+            <li>Производственные мощности для мелкосерийного производства</li>
+        </ul>
+    </section>
+
+    <section class="slide" id="science-8">
+        <figure>
+            <img class="cover" src="pictures/electronics.jpg" alt="">
+            <figcaption class="copyright right white">
+                <a href="https://aes.vsu.ru/">© ПИШ ВГУ</a>
+            </figcaption>
+        </figure>
+    </section>
+
+    <section class="slide" id="science-9">
+        <h2>Партнёры</h2>
+        <div class="grid">
+            <img src="pictures/intehros-logo.svg" alt="Логотип Интехрос">
+            <img src="pictures/nict-logo.svg" alt="Логотип НИЦТ">
+            <img src="pictures/niet-logo.svg" alt="Логотип НИЭТ">
+            <img src="pictures/rif-logo.svg" alt="Логотип РИФ">
+            <img src="pictures/sitronics-logo.svg" alt="Логотип Sitronics">
+            <img src="pictures/sozvezdie-logo.svg" alt="Логотип Концерна Созвездие">
+            <img src="pictures/vega-logo.svg" alt="Логотип Вега">
+            <img src="pictures/vzpps-logo.svg" alt="Логотип ВЗПП-С">
+        </div>
+        <style>
+            #science-9 .grid {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            #science-9 img {
+                width: 180px;
+                height: auto;
+            }
+        </style>
+    </section>
+
+    <section class="slide" id="education-1">
+        <h2>Образование</h2>
+        <figure>
+            <img class="cover" src="pictures/hall.png" alt="Холл, залитый солнечным светом, с цветными лестницами по бокам и большими окнами, в котором царит атмосфера уюта и творчества.">
+            <figcaption class="copyright right white">
+                <a href="https://andreykolesnikov.com/">© Андрей Колесников и Александр Клюквин</a>
+            </figcaption>
+        </figure>
+    </section>
+
+    <section class="slide" id="education-2">
+        <h2>Что требуют работодатели</h2>
+        <ol>
+            <li>Высокий уровень профессиональных компетенций</li>
+            <li>Способность выдержать высокую конкуренцию</li>
+            <li>Активная жизненная позиция и инициативность</li>
+            <li>Способность к постоянному обучению</li>
+            <li>Разносторонние знания и универсальность</li>
+            <li>Гибкость и адаптивность к условиям труда</li>
+            <li>Коммуникабельность и умение работать в команде</li>
+        </ol>
+    </section>
+
+    <section class="slide" id="education-3">
+        <h2>Фундаментальная подготовка</h2>
+        <p></p>
+        <div class="columns three">
+            <p>В аудиториях</p>
+            <p>Вне аудиторий</p>
+            <p>Вне университета</p>
+            <ul>
+                <li>Лекции</li>
+                <li>Лабораторные</li>
+                <li>Практические</li>
+                <li>Семинары</li>
+                <li>Курсовые</li>
+                <li>Практики</li>
+            </ul>
+            <ul>
+                <li>Стажировки</li>
+                <li>Проекты</li>
+                <li>Сертификация</li>
+                <li>ДПО</li>
+                <li>Наука</li>
+                <li>Актив</li>
+            </ul>
+            <ul>
+                <li>Работа</li>
+                <li>Общение</li>
+                <li>Школа</li>
+                <li>Инженерия</li>
+                <li>Турниры</li>
+                <li>Поездки</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="slide" id="education-4">
+        <h2>Инженерное мышление</h2>
+        <p></p>
+        <div class="columns three">
+            <p>Структура</p>
+            <p>Ограничения</p>
+            <p>Компромиссы</p>
+            <ul>
+                <li>Системный анализ</li>
+                <li>Математический аппарат</li>
+                <li>Критическое мышление</li>
+            </ul>
+            <ul>
+                <li>Искусство пренебречь</li>
+                <li>Опыт моделирования</li>
+                <li>Знание стандартов</li>
+            </ul>
+            <ul>
+                <li>Понимание потребностей</li>
+                <li>Понимание возможностей</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="slide" id="education-5">
+        <h2>Личностный рост</h2>
+        <p></p>
+        <div class="columns three">
+            <p>Организация деятельности</p>
+            <p>Формирование любопытства</p>
+            <p>Опытные и эрудированные коллеги</p>
+            <ul>
+                <li>Навыки планирования</li>
+                <li>Навыки ведения деятельности</li>
+            </ul>
+            <ul>
+                <li>Устойчивый интерес</li>
+                <li>Постоянное обучение</li>
+                <li>Конвергенция наук</li>
+            </ul>
+            <ul>
+                <li>Понимание людей</li>
+                <li>Работа в команде</li>
+                <li>Профессиональное сообщество</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="slide" id="education-6">
+        <h2>Обновление программ</h2>
+        <p></p>
+        <ul>
+            <li>Появление нового в науке или в практике</li>
+            <li>Формирование востребованной компетенции</li>
+            <li>Актуализация образовательной программы</li>
+            <li>Внедрение в обучение</li>
+        </ul>
+    </section>
+
+    <section class="slide" id="education-ikt-1">
+        <h2>Инфокоммуникационные технологии и системы связи</h2>
+        <figure>
+            <img class="cover" src="pictures/lection.png" alt="">
+            <figcaption class="copyright right white">
+                <a href="https://andreykolesnikov.com/">© Андрей Колесников и Александр Клюквин</a>
+            </figcaption>
+        </figure>
+    </section>
+
+    <section class="slide" id="education-ikt-2">
+        <h2>Особенности программы</h2>
+        <p></p>
+        <ul>
+            <li>Физика и математика на уровне передовых научных исследований</li>
+            <li>Глубокое понимание теоретической и прикладной радиотехники</li>
+            <li>Опыт разработки и сопровождения современных систем телекоммуникаций</li>
+            <li>Высокий уровень подготовки в области информационных технологий и разработки программного обеспечения</li>
+        </ul>
+    </section>
+
+    <section class="slide" id="education-ikt-3">
+        <h2>Акцент на «железо»</h2>
+        <p></p>
+        <ul>
+            <li>Проведения теоретических и экспериментальных исследований под руководством опытных специалистов</li>
+            <li>Участие в проектировании и отладке современных средств связи, навигации, радиолокации и радиоэлектронной борьбы</li>
+            <li>Опыт администрирования современных инфокоммуникационных систем</li>
+            <li>Разработка специализированного программного обеспечения</li>
+        </ul>
+    </section>
+
+    <section class="slide" id="education-ikt-4">
+        <img class="cover" src="pictures/ikt-courses.svg" alt="">
+        <style>
+            #education-ikt-4 img {
+                width: 90%;
+                height: auto;
+            }
+
+            #education-ikt-4::after {
+                display: none;
+            }
+        </style>
+    </section>
+
+    <section class="slide" id="education-ikt-5">
+        <h2>Документы</h2>
+        <p></p>
+        <ul>
+            <li>
+                <a href="https://fgos.ru/fgos/fgos-11-03-02-infokommunikacionnye-tehnologii-i-sistemy-svyazi-930/" target="_blank" rel="noopener">
+                    Федеральный государственный образовательный стандарт
+                </a>
+            </li>
+            <li>
+                Профессиональные стандарты:
+                <ol>
+                    <li class="prof-standard">«<a href="https://profstandart.rosmintrud.ru/obshchiy-informatsionnyy-blok/natsionalnyy-reestr-professionalnykh-standartov/reestr-professionalnykh-standartov/index.php?ELEMENT_ID=126115" target="_blank" rel="noopener">Специалист по эксплуатации радиоэлектронных средств (инженер-электроник)</a>»,</li>
+                    <li class="prof-standard">«<a href="https://profstandart.rosmintrud.ru/obshchiy-informatsionnyy-blok/natsionalnyy-reestr-professionalnykh-standartov/reestr-professionalnykh-standartov/index.php?ELEMENT_ID=117482" target="_blank" rel="noopener">Системный администратор информационно-коммуникационных систем»</a>»,</li>
+                    <li class="prof-standard">«<a href="https://profstandart.rosmintrud.ru/obshchiy-informatsionnyy-blok/natsionalnyy-reestr-professionalnykh-standartov/reestr-professionalnykh-standartov/index.php?ELEMENT_ID=50442" target="_blank" rel="noopener">Специалист по администрированию сетевых устройств информационно-коммуникационных систем</a>»,</li>
+                    <li class="prof-standard">«<a href="https://profstandart.rosmintrud.ru/obshchiy-informatsionnyy-blok/natsionalnyy-reestr-professionalnykh-standartov/reestr-professionalnykh-standartov/index.php?ELEMENT_ID=87092" target="_blank" rel="noopener">Специалист в области радиоприемных устройств</a>»,</li>
+                    <li class="prof-standard">«<a href="https://profstandart.rosmintrud.ru/obshchiy-informatsionnyy-blok/natsionalnyy-reestr-professionalnykh-standartov/reestr-professionalnykh-standartov/index.php?ELEMENT_ID=87093" target="_blank" rel="noopener">Инженер-радиоэлектронщик в области радиотехники и телекоммуникаций</a>»,</li>
+                    <li class="prof-standard">«<a href="https://profstandart.rosmintrud.ru/obshchiy-informatsionnyy-blok/natsionalnyy-reestr-professionalnykh-standartov/reestr-professionalnykh-standartov/index.php?ELEMENT_ID=117888" target="_blank" rel="noopener">Инженер-программист радиоэлектронных средств и комплексов</a>»,</li>
+                    <li class="prof-standard">«<a href="https://profstandart.rosmintrud.ru/obshchiy-informatsionnyy-blok/natsionalnyy-reestr-professionalnykh-standartov/reestr-professionalnykh-standartov/index.php?ELEMENT_ID=57015" target="_blank" rel="noopener">Специалист по научно-исследовательским и опытно-конструкторским разработкам</a>»</li>
+                </ol>
+            </li>
+            <li>
+                <a href="https://edu.vsu.ru/webservice/pluginfile.php/64314/mod_data/content/6849358/%D0%9E%D0%9F%D0%9E%D0%9F%2011.03.02%20%D0%98%D0%BD%D1%84%D0%BE%D0%BA%D0%BE%D0%BC%D0%BC%D1%83%D0%BD%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8%20%D0%B8%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B%20%D1%81%D0%B2%D1%8F%D0%B7%D0%B8.pdf" target="_blank" rel="noopener">
+                    Образовательная программа
+                </a>
+            </li>
+            <li>
+                <a href="https://edu.vsu.ru/webservice/pluginfile.php/7669882/mod_data/content/6849245/11.03.02_%D0%98%D0%9A%D0%A2_%D0%94%D0%9E_%D0%98%D0%9A%D0%A2%D0%A1%D0%A1_2025%2B%2B.plx.xlsx.pdf?token=0e9840141177eb3157c07d1b249f646f" target="_blank" rel="noopener">
+                    Учебный план
+                </a>
+            </li>
+        </ul>
+        <style>
+            #education-ikt-5 .prof-standard {
+                font-size: 16px;
+                line-height: 1.25;
+            }
+        </style>
+    </section>
+
+    <section class="slide" id="education-11">
+        <h2>Магистратура</h2>
+        <p></p>
+        <table>
+            <tbody>
+                <tr>
+                    <th scope="col">Направление подготовки</th>
+                </tr>
+                <tr>
+                    <th class="mark">Информатика и вычислительная техника</th>
+                </tr>
+                <tr>
+                    <th class="mark">Инфокоммуникационные технологии и системы связи</th>
+                </tr>
+                <tr>
+                    <th class="mark">Радиофизика (2)</th>
+                </tr>
+                <tr>
+                    <th class="mark">Фотоника и оптоинформатика</th>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="slide" id="education-12">
+        <h2>Обучение</h2>
+        <figure>
+            <img class="cover" src="pictures/storage.png" alt="Светлый холл со шкафчиками для студентов и человеком, идущим сквозь него.">
+            <figcaption class="copyright right white">
+                <a href="https://andreykolesnikov.com/">© Андрей Колесников и Александр Клюквин</a>
+            </figcaption>
+        </figure>
+    </section>
+
+    <section class="slide" id="education-12">
+        <h2>Виды занятий</h2>
+        <ul>
+            <li><strong>Лекции</strong> (теория, объект, предмет, гипотезы, методы, данные)</li>
+            <li><strong>Практические занятия</strong> (построение моделей, решение задач, аналитические и расчётные данные)</li>
+            <li><strong>Лабораторные работы</strong> (методы измерений, эмпирические данных)</li>
+            <li><strong>Семинары</strong> (дискуссии, апробация, коллективный поиск решений)</li>
+            <li><strong>Самостоятельная работа</strong> (профессиональный рост, дисциплина, мотивация)</li>
+        </ul>
+    </section>
+
+    <section class="slide" id="education-13">
+        <h2>Лекции</h2>
+        <ul class="columns two">
+            <li><strong>Учебник</strong><br>Анализ заголовков и построение пространства<br>Подготовка вопросов преподавателю</li>
+            <li><strong>Конспект</strong><br>Искусство пренебречь несущественным<br>Система сокращений<br>Система выделений</li>
+        </ul>
+    </section>
+
+    <section class="slide" id="education-14">
+        <h2>Лекции</h2>
+        <ul class="columns two">
+            <li><strong>Вопросы</strong><br>Понимание непонятных моментов<br>Акценты с профессиональной точки зрения</li>
+            <li><strong>Заметки</strong><br>Организационные / Задания преподавателя<br>Ссылки на источники</li>
+        </ul>
+    </section>
+
+    <section class="slide" id="education-15">
+        <h2>Важно</h2>
+        <ol>
+            <li>Согласие на обработку персональных данных</li>
+            <li>Парням нужно зарегистрироваться во 2-ом отделе (к. 340)</li>
+            <li>Все вопросы по общежитию решаются через деканат</li>
+            <li>Собрание студентов на занятии по физической культуре</li>
+            <li>Посещаемость, допуск к сессии, хвосты, пересдачи</li>
+            <li>Права и обязанности</li>
+            <li>Медицинское обслуживание и психологическая поддержка</li>
+        </ol>
+    </section>
+
+    <section class="slide" id="final-1">
+        <h2>Контакты</h2>
+        <p></p>
+        <div class="columns two">
+            <article>
+                <img src="pictures/stepkin-qr.svg" alt="" height="120">
+                <h3>Степкин<br>Владислав<br>Андреевич</h3>
+                <p><a href="tel:+79204694530">+7 (920) 469-45-30</a><br><a href="mailto:stepkin@phys.vsu.ru">stepkin@phys.vsu.ru</a></p>
+            </article>
+            <article>
+                <img src="pictures/korovchenko-qr.svg" alt="" height="120">
+                <h3>Коровченко<br>Игорь<br>Сергеевич</h3>
+                <p><a href="tel:+79042121307">+7 (904) 212-13-07</a><br><a href="mailto:korovchenko@phys.vsu.ru">korovchenko@phys.vsu.ru</a></p>
+            </article>
+        </div>
+        <style>
+            #final-1 article {
+                display: grid;
+                grid-template: "qr info" "qr links";
+                grid-template-columns: min-content 1fr;
+                gap: 10px;
+            }
+
+            #final-1 article > img {
+                grid-area: qr;
+                padding: 15px;
+            }
+
+            #final-1 article > h3 {
+                grid-area: info;
+                margin: 0;
+                padding: 0;
+            }
+
+            #final-1 article > p {
+                grid-area: links;
+            }
+        </style>
+    </section>
+
+    <section class="slide" id="final-2">
+        <h2>Информация</h2>
+        <p></p>
+        <div class="columns two">
+            <article>
+                <img src="pictures/aes-qr.svg" alt="">
+            </article>
+            <article>
+                <img src="pictures/ikt-qr.svg" alt="">
+            </article>
+        </div>
+        <style>
+            #final-2 article {
+                display: grid;
+                grid-template: "qr" "info";
+                grid-template-columns: 1fr;
+                justify-content: center;
+                align-items: center;
+            }
+
+            #final-2 img {
+                grid-area: qr;
+                padding: 15px;
+                width: 180px;
+            }
+
+            #final-2 h3 {
+                grid-area: info;
+                margin-block-start: 0px;
+                margin-block-end: 0px;
+                font-size: 1.15em;
+                line-height: 1.25;
+                width: min-content;
+            }
+            
+            #final-2 a {
+                width: min-content;
+                text-decoration: none;
+            }
+        </style>
+    </section>
+
+    <footer class="badge">
+        <a href="https://github.com/fine-solutions/aes-student-ikt">Исходный код</a>
+    </footer>
+
+    <div class="progress"></div>
+
+    <script src="shower/shower.js"></script>
+    <!-- Copyright © 2025 ПИШ ВГУ -->
+
+</body>
+</html>
